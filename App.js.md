@@ -33,15 +33,17 @@
 * Line 48 - 50: It iterates through each document in the `querySnapshot`, extracting its data and adding it to the `todosArr`. Additionally, it assigns a unique `id` to each todo based on the document's ID.
 * Line 51: The `todosArr` array, which contains the todo items retrieved from the Firestore database, is set as the new state for the `todos` state variable. This will trigger a re-render of the component with the updated todo list.
 * Line 53: This line returns a cleanup function that unsubscribes the real-time data listener when the component unmounts. This helps prevent memory leaks and ensures that the listener is no longer active when the component is no longer in use.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 57: This is an asynchronous function that is typically called when a user interacts with a todo item to toggle its completion status.
+* Line 58 - 61: The function uses the `updateDoc` function to update a specific Firestore document. It is identified by the 'todos' collection, the `todo.id` representing the document's unique ID, and it updates the `completed` field with the opposite value of the current `todo.completed` status.
+* Line 64: This is an asynchronous function that is typically called when a user interacts with a todo item to delete it.
+* Line 65: The function uses the `deleteDoc` function to delete a specific Firestore document. It specifies the 'todos' collection, and the document to delete is identified by its unique ID, `id`.
+* Line 69: This `<div>` element has a background style specified by the style.bg class.
+* Line 70: This <div> element represents a container with a specific background and styling for the todo app content.
+* Line 71: An `<h3>` heading element displaying the title "Todo App" with specific styling.
+* Line 72: A form element used for adding new todo items. When submitted, it calls the `createTodo` function. It contains an input field and an "Add Todo" button.
+* Line 73 - 79: Input element:
+   - `value={input}`: The input element's value is controlled by the input state variable.
+   - `onChange`: It handles changes to the input value, updating the input state with the new value.
 * Line :
 * Line :
 * Line :
