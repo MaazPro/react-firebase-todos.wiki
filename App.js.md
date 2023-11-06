@@ -10,30 +10,29 @@
     - `doc`: Represents a reference to a specific Firestore document by its ID.
     - `addDoc`: Enables the addition of new documents to a Firestore collection.
     - `deleteDoc`: Used to delete a specific Firestore document.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+* Line 15: This code defines an object named style that contains various CSS classes or styles as string values. 
+* Line 16: This style sets the background of an element to a gradient from '#2F80ED' to '#1CB5E0' and covers the entire height and width of the screen.
+* Line 17: This style defines a container element with a specific background color, maximum width, rounded corners, and a shadow, making it visually appealing.
+* Line 18: This style is applied to headings with a specific font size, bold font weight, center-aligned text, and a specific text color.
+* Line 19: This style is used for form elements and arranges them with equal spacing between form elements.
+* Line 20: This style is applied to input elements with specific border and padding styles, as well as a large text size.
+* Line 21: This style is applied to buttons, setting border, padding, background color, and text color, giving them a particular visual style.
+* Line 22: This style is used for elements displaying a count and centers the text.
+* Line 25: Functional component `App()`.
+* Line 26: This line defines a state variable `todos` and a corresponding function `setTodos` using the `useState` hook. todos is initialized as an empty array, and this state will be used to manage a list of `todo` items in the component's state.
+* Line 27: This line defines another state variable `input` and a corresponding function `setInput` using the `useState` hook. `input` is initialized as an empty string, and this state will be used to manage user input.
+* Line 30: This is an asynchronous function that is called when a form is submitted, e.g., when a user is adding a new todo.
+* Line 31: This line is an attempt to prevent the default behavior of the form submission
+* Line 32: The function checks if the input is an empty string. If it's empty, an alert message is shown, informing the user to enter a valid todo. Then, the function returns, preventing further execution.
+* Line 36 - 39: It uses the `addDoc` function to add a new document to the Firestore database's 'todos' collection. The document contains two fields: `text` (the content of the todo) and `completed` (a boolean indicating whether the todo is completed or not).
+* Line 40: After adding the todo to the database, the `input` state variable is reset to an empty string. This likely clears the input field to prepare for the addition of the next todo.
+* Line 44: This code utilizes the `useEffect` hook to perform side effects in a functional component. It specifies that this effect should run when the component mounts (due to an empty dependency array `[]`).
+* Line 45: This line defines a Firestore query, which targets the 'todos' collection within the Firestore database. It uses the `query` and `collection` functions from the Firebase Firestore library.
+* Line 46: This line subscribes to real-time updates on the Firestore query. When there are changes in the 'todos' collection, the provided callback function is executed. The callback function processes the `querySnapshot`, which represents the results of the query.
+* Line 47: It initializes an empty array `todosArr` to collect the data.
+* Line 48 - 50: It iterates through each document in the `querySnapshot`, extracting its data and adding it to the `todosArr`. Additionally, it assigns a unique `id` to each todo based on the document's ID.
+* Line 51: The `todosArr` array, which contains the todo items retrieved from the Firestore database, is set as the new state for the `todos` state variable. This will trigger a re-render of the component with the updated todo list.
+* Line 53: This line returns a cleanup function that unsubscribes the real-time data listener when the component unmounts. This helps prevent memory leaks and ensures that the listener is no longer active when the component is no longer in use.
 * Line :
 * Line :
 * Line :
