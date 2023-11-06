@@ -1,0 +1,5 @@
+```css
+1 @tailwind base;
+2 @tailwind components;
+3 @tailwind utilities;
+```
