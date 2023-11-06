@@ -1,3 +1,55 @@
+* Line 1: Imports React, useState, and useEffect are imported from the 'react' library.
+* Line 2: `AiOutlinePlus` is imported from the 'react-icons/ai' library. This component represents a plus icon.
+* Line 3: Imported from a local file, presumably representing a React component for individual todo items.
+* Line 4: Imported from a local 'firebase' file.
+* Line 5 - 13: Imports from the 'Firestore'
+    - `query`: Used to create queries to retrieve specific data from a Firestore collection.
+    - `collection`: Represents a Firestore collection where documents are stored. It's used to reference a specific collection.
+    - `onSnapshot`: Allows you to set up real-time listeners to monitor changes in Firestore data, like additions, updates, or deletions.
+    - `updateDoc`: Used to update the contents of an existing Firestore document.
+    - `doc`: Represents a reference to a specific Firestore document by its ID.
+    - `addDoc`: Enables the addition of new documents to a Firestore collection.
+    - `deleteDoc`: Used to delete a specific Firestore document.
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
+* Line :
 ```javascript
 1 import React, { useState, useEffect } from 'react';
 2 import { AiOutlinePlus } from 'react-icons/ai';
