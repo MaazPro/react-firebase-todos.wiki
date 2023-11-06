@@ -44,6 +44,12 @@
 * Line 73 - 79: Input element:
    - `value={input}`: The input element's value is controlled by the input state variable.
    - `onChange`: It handles changes to the input value, updating the input state with the new value.
+* Line 80 - 82: A button element with specific styling that allows users to add a new todo item.
+* Line 84: An unordered list element that contains the list of todo items.
+* Line 85 - 92: It maps through the `todos` array using the map function and renders a `<Todo>` component for each todo item, passing the todo item data, the `toggleComplete` function, and the `deleteTodo `function as props.
+* Line 94 - 96: It conditionally displays the count of todos when there is at least one todo. If there are no todos, this part is null.
+* Line 102: It exports the `App` file.
+* Line :
 * Line :
 * Line :
 * Line :
