@@ -49,14 +49,7 @@
 * Line 85 - 92: It maps through the `todos` array using the map function and renders a `<Todo>` component for each todo item, passing the todo item data, the `toggleComplete` function, and the `deleteTodo `function as props.
 * Line 94 - 96: It conditionally displays the count of todos when there is at least one todo. If there are no todos, this part is null.
 * Line 102: It exports the `App` file.
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
-* Line :
+
 ```javascript
 1 import React, { useState, useEffect } from 'react';
 2 import { AiOutlinePlus } from 'react-icons/ai';
